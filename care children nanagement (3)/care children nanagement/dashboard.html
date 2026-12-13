@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | LittleSteps</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            🌸 LittleSteps
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="dashboard.html" class="active">
+                <i class="fas fa-chart-pie"></i> Dashboard
+            </a>
+
+            <a href="#children">
+                <i class="fas fa-child"></i> Children
+            </a>
+
+            <a href="#parents">
+                <i class="fas fa-users"></i> Parents
+            </a>
+
+            <a href="#teachers">
+                <i class="fas fa-chalkboard-teacher"></i> Teachers
+            </a>
+
+            <a href="#classes">
+                <i class="fas fa-book"></i> Classes
+            </a>
+
+            <a href="#attendance">
+                <i class="fas fa-calendar-check"></i> Attendance
+            </a>
+
+            <a href="#payments">
+                <i class="fas fa-wallet"></i> Payments
+            </a>
+
+            <a href="#activities">
+                <i class="fas fa-palette"></i> Activities
+            </a>
+
+            <a href="#reports">
+                <i class="fas fa-chart-bar"></i> Reports
+            </a>
+
+            <a href="#settings">
+                <i class="fas fa-cog"></i> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h2>Dashboard Overview</h2>
+                <p>Welcome back, Admin! 💜</p>
+            </div>
+
+            <div class="profile">
+                <button class="notification">
+                    <i class="fas fa-bell"></i>
+                </button>
+
+                <div class="avatar">A</div>
+
+                <div>
+                    <h4>Administrator</h4>
+                    <small>Admin Account</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME BANNER -->
+        <section class="welcome-banner">
+
+            <div>
+                <h2>Hello, Welcome to LittleSteps! 🌸</h2>
+                <p>
+                    Let's make today a wonderful day
+                    for our little learners.
+                </p>
+            </div>
+
+            <div class="banner-icon">🧸 🌈</div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card purple">
+                <div class="stat-icon">
+                    <i class="fas fa-child"></i>
+                </div>
+                <p>Total Children</p>
+                <h2 id="childrenCount">120</h2>
+                <small>Registered children</small>
+            </div>
+
+            <div class="stat-card pink">
+                <div class="stat-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <p>Total Teachers</p>
+                <h2>18</h2>
+                <small>Active teachers</small>
+            </div>
+
+            <div class="stat-card blue">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <p>Total Parents</p>
+                <h2>95</h2>
+                <small>Registered parents</small>
+            </div>
+
+            <div class="stat-card green">
+                <div class="stat-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <p>Present Today</p>
+                <h2>108</h2>
+                <small>Children present</small>
+            </div>
+
+        </section>
+
+
+        <!-- CONTENT GRID -->
+        <section class="content-grid">
+
+            <!-- ATTENDANCE -->
+            <div class="panel">
+                <div class="panel-heading">
+                    <h3>Today's Attendance</h3>
+                    <span class="today">Today</span>
+                </div>
+
+                <div class="attendance-row">
+                    <span>Present</span>
+                    <strong class="present">108</strong>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-present"></div>
+                </div>
+
+                <div class="attendance-row">
+                    <span>Absent</span>
+                    <strong class="absent">12</strong>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-absent"></div>
+                </div>
+
+                <div class="attendance-row">
+                    <span>Attendance Rate</span>
+                    <strong>90%</strong>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+            <div class="panel">
+                <h3>Quick Actions ✨</h3>
+
+                <div class="quick-actions">
+
+                    <button onclick="showAction('Add New Child')">
+                        <i class="fas fa-user-plus"></i>
+                        Add Child
+                    </button>
+
+                    <button onclick="showAction('Add New Teacher')">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        Add Teacher
+                    </button>
+
+                    <button onclick="showAction('Mark Attendance')">
+                        <i class="fas fa-calendar-check"></i>
+                        Attendance
+                    </button>
+
+                    <button onclick="showAction('Record Payment')">
+                        <i class="fas fa-wallet"></i>
+                        Add Payment
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- RECENT CHILDREN -->
+        <section class="panel recent-panel">
+
+            <div class="panel-heading">
+                <h3>Recent Children</h3>
+                <a href="#children">View All</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Child Name</th>
+                            <th>Age</th>
+                            <th>Class</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Amira Hassan</td>
+                            <td>4 Years</td>
+                            <td>Butterfly</td>
+                            <td><span class="badge present-badge">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Adam Mohamed</td>
+                            <td>5 Years</td>
+                            <td>Sunshine</td>
+                            <td><span class="badge present-badge">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Maryan Ali</td>
+                            <td>3 Years</td>
+                            <td>Rainbow</td>
+                            <td><span class="badge present-badge">Active</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Yusuf Ahmed</td>
+                            <td>4 Years</td>
+                            <td>Butterfly</td>
+                            <td><span class="badge present-badge">Active</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+
+        <footer>
+            © 2026 LittleSteps Daycare Management System 💜
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Children Management | LittleSteps</title>
+    <link rel="stylesheet" href="children.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>🌸 LittleSteps</h2>
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="children.html" class="active">👶 Children</a>
+        <a href="parents.html">👨‍👩‍👧 Parents</a>
+        <a href="teachers.html">👩‍🏫 Teachers</a>
+        <a href="classes.html">📚 Classes</a>
+        <a href="attendance.html">📅 Attendance</a>
+        <a href="payments.html">💳 Payments</a>
+        <a href="activities.html">🎨 Activities</a>
+        <a href="reports.html">📈 Reports</a>
+        <a href="settings.html">⚙️ Settings</a>
+
+        <a href="login.html" class="logout">↪ Logout</a>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1>Children Management 👶</h1>
+                <p>Manage your little learners here.</p>
+            </div>
+            <div class="admin">🌸 Admin</div>
+        </header>
+
+        <section class="welcome">
+            <h2>Our Little Stars! 🌈</h2>
+            <p>Keep children's information organized and updated.</p>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <span>👶</span>
+                <p>Total Children</p>
+                <h2 id="totalChildren">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <span>🌸</span>
+                <p>Girls</p>
+                <h2 id="totalGirls">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <span>🧸</span>
+                <p>Boys</p>
+                <h2 id="totalBoys">0</h2>
+            </div>
+        </section>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <h2>Register New Child</h2>
+            </div>
+
+            <form id="childForm">
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label>Child Full Name</label>
+                        <input type="text" id="childName"
+                        placeholder="Enter child name" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Date of Birth</label>
+                        <input type="date" id="dob" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Gender</label>
+                        <select id="gender" required>
+                            <option value="">Select Gender</option>
+                            <option value="Boy">Boy</option>
+                            <option value="Girl">Girl</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Parent Name</label>
+                        <input type="text" id="parentName"
+                        placeholder="Enter parent name" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Contact Number</label>
+                        <input type="tel" id="phone"
+                        placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Assigned Class</label>
+                        <select id="className" required>
+                            <option value="">Select Class</option>
+                            <option>Butterfly</option>
+                            <option>Sunshine</option>
+                            <option>Rainbow</option>
+                            <option>Little Stars</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="save-btn" id="saveBtn">
+                    + Register Child
+                </button>
+
+            </form>
+        </section>
+
+        <section class="panel children-panel">
+
+            <div class="panel-heading">
+                <h2>Registered Children</h2>
+                <input type="search" id="search"
+                placeholder="Search children...">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Child Name</th>
+                            <th>Date of Birth</th>
+                            <th>Gender</th>
+                            <th>Parent</th>
+                            <th>Phone</th>
+                            <th>Class</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="childrenTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No children registered yet. 🌸</p>
+
+        </section>
+
+        <footer>
+            © 2026 LittleSteps Daycare Management System 💜
+        </footer>
+
+    </main>
+</div>
+
+<script src="children.js"></script>
+</body>
+</html>
